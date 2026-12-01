@@ -1,10 +1,14 @@
 package in.omkaleshvar;
 
+import in.omkaleshvar.notification.EmailService;
+import in.omkaleshvar.notification.NotificationService;
+
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
    public  static void main(String[] args) {
-      OrderService order = new OrderService();
+       NotificationService notification = new EmailService();
+      OrderService order = new OrderService(notification);
       order.placeOrder();
     }
 }

@@ -1,8 +1,15 @@
 package in.omkaleshvar;
 
+import in.omkaleshvar.notification.EmailService;
+import in.omkaleshvar.notification.NotificationService;
+
 public class OrderService {
 
-    EmailService notification = new EmailService();
+    NotificationService notification ;
+
+    public OrderService(NotificationService notification) {
+        this.notification = notification;
+    }
 
     public void placeOrder() {
         System.out.println("Order Placed");
